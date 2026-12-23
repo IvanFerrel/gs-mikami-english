@@ -1,6 +1,6 @@
 ==============================================================================
  GS (Ghost Sweeper) Mikami - PC Engine Super CD-ROM2
- English translation of the whole game, v1.0.2                     2026-12-23
+ English translation of the whole game, v1.0.3                     2026-12-23
  By Ivan Ferrel, made with the help of AI (Claude)
  https://github.com/IvanFerrel/gs-mikami-english
 ==============================================================================
@@ -26,8 +26,8 @@ The game itself is NOT included. You need your own copy of the disc.
   - A program for xdelta patches, such as Delta Patcher (it has a window) or
     xdelta3 (command line).
   - An emulator that plays PC Engine CD games, and the Super CD-ROM2
-    System Card 3.0, like the original game. This patch was tested in the
-    Beetle PCE core of RetroArch, not on a real console.
+    System Card 3.0, like the original game. It also works on a
+    real console with a Turbo Everdrive Pro (see section 9).
 
 
 ------------------------------------------------------------------------------
@@ -63,9 +63,9 @@ The game itself is NOT included. You need your own copy of the disc.
         SHA-1  4a78d56ee058b785aa420f2a6f4819599236081f
 
      Track 02 AFTER the patch (English)      Size  44304624 bytes
-        CRC32  A4371679
-        MD5    db52bbf5f2472abd3ce0172d44ee3212
-        SHA-1  221fc41cc755cf3fd38cb505b37f98dee13466ff
+        CRC32  2C7FB444
+        MD5    20ddb6999cb5211f5e6b00b9b5fdf3c9
+        SHA-1  fc05e374e0a61dff22ffc5b2704e323158b37fbb
 
 
 ------------------------------------------------------------------------------
@@ -165,6 +165,7 @@ The game itself is NOT included. You need your own copy of the disc.
 
   Credits
      Ivan Ferrel : idea, direction and playtesting of the whole game.
+     smurfbert : testing on a real console (Turbo Everdrive Pro).
      Claude (AI) : translation, hacking and tools.
 
   Project page (newest version, and the place to report mistakes)
@@ -184,5 +185,23 @@ The game itself is NOT included. You need your own copy of the disc.
      The game is NOT included: you need your own copy of the disc. Please do not
      sell this patch, and do not share discs that are already patched.
      It comes with no guarantee. Use it at your own risk, on a copy.
+
+
+------------------------------------------------------------------------------
+ 9. REAL CONSOLE, AND WHAT IS NEW IN V1.0.3
+------------------------------------------------------------------------------
+
+  The problem : in v1.0.2 and older, on a real console, a line of bad pixels
+                showed for an instant when a subtitle appeared. Emulators do
+                not show it. It came from this patch, not from the original
+                game: the subtitles sent their colors to the video chip while
+                the screen was being drawn.
+  The fix     : the colors are now sent between one picture and the next.
+                The translation did not change.
+  Confirmed   : by smurfbert on a real console with a Turbo Everdrive Pro:
+                intro movie, start of the story and first card fight, with no
+                glitches.
+  Not tested  : the rest of the game on a real console. It was tested in the
+                Beetle PCE core of RetroArch.
 
 ==============================================================================

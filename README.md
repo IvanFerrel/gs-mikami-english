@@ -30,6 +30,15 @@ Notes:
 
 ## What's new
 
+**v1.0.3**
+
+- **Now works without glitches on real hardware**, confirmed by **smurfbert** with a Turbo Everdrive Pro (intro movie,
+  start of the story and first card fight).
+- What was wrong: on a real console, a line of bad pixels showed for an instant when a subtitle appeared. The
+  subtitles sent their colors to the video chip while the screen was being drawn. Now they are sent between one
+  picture and the next. Emulators do not show this glitch, and the original game does not have it.
+- The translation did not change.
+
 **v1.0.2**
 
 - The three warnings shown when the console's save memory is full or damaged are in English.
@@ -59,7 +68,7 @@ is provided.
 | Track 02 | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|
 | Before (Japanese) | D8ED75CF | 94581d123168a43c4e39a3a06753fca6 | 4a78d56ee058b785aa420f2a6f4819599236081f |
-| After (English) | A4371679 | db52bbf5f2472abd3ce0172d44ee3212 | 221fc41cc755cf3fd38cb505b37f98dee13466ff |
+| After (English) | 2C7FB444 | 20ddb6999cb5211f5e6b00b9b5fdf3c9 | fc05e374e0a61dff22ffc5b2704e323158b37fbb |
 
 More help, and the data of the 18 tracks: [README.txt](patches/README.txt).
 
@@ -98,7 +107,10 @@ More help, and the data of the 18 tracks: [README.txt](patches/README.txt).
 * Made with the help of **AI** (Claude, by Anthropic): translation, changes to the program and tools. No
   Japanese speaker has checked the translation, so there may be mistakes. If you find one, please open an
   [issue](../../issues) with a screenshot.
-* Tested in the Beetle PCE core of RetroArch. Not tested on a real console.
+* The whole game was tested in the Beetle PCE core of RetroArch.
+* On a real console (Turbo Everdrive Pro), smurfbert tested v1.0.3 in the intro movie, the start of the story and the
+  first card fight, with no glitches. The rest of the game has not been tested on a console. If you see something wrong
+  there, please open an [issue](../../issues).
 
 ## More screenshots
 
@@ -127,6 +139,7 @@ How to open it: [Bug fixes and secrets](patches/GS%20Mikami%20-%20bug%20fixes%20
 ## Credits
 
 - **Ivan Ferrel**: idea, direction and playtesting of the whole game.
+- **smurfbert**: testing on a real console (Turbo Everdrive Pro).
 - **Claude** (AI): translation, hacking and tools.
 
 ## Legal
