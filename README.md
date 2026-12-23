@@ -23,12 +23,18 @@ English: the whole game, all three chapters.
 
 Notes:
 - Everything you see in a normal game is in English, except a few signs drawn in the scenery.
-- Still in Japanese, and hard to find: the voices of the previews in the hidden bonus menu, the wrong
-  System Card screen, and the warnings shown when the console's save memory has a problem.
+- Still in Japanese, and hard to find: the warnings shown when the console's save memory has a problem.
 - In the last fight of chapter 1, what Mikami shouts when she attacks has no subtitle: there was no memory left.
 - The lyrics of the two songs are not translated, out of respect for their copyright. The opening song
-  shows its title and authors once. The ending song shows nothing extra, because the staff credits are
-  on the screen.
+  shows its title and authors once, and so does the ending song in the bonus art. During the ending
+  itself nothing extra is shown, because the staff credits are on the screen.
+
+## What's new in v1.0.1
+
+- The hidden bonus menu is now complete in English: subtitles for the three chapter previews, the
+  wrong-version screen and the shopkeeper's voice, and an English background.
+- The song of the bonus art shows its title and authors.
+- The story did not change.
 
 ## Download and patching
 
@@ -47,7 +53,7 @@ is provided.
 | Track 02 | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|
 | Before (Japanese) | D8ED75CF | 94581d123168a43c4e39a3a06753fca6 | 4a78d56ee058b785aa420f2a6f4819599236081f |
-| After (English) | 4536B12D | 64c37771df02476253a776e41c93cbed | a646796c92b1a4901f31025571738a0146949f5e |
+| After (English) | B6792D0B | 91e352a5e7e076cb5feeaa6d71376564 | 2a8a459cd69c768abad0ef0fc3cbbdbab78ad0fb |
 
 More help, and the data of the 18 tracks: [README.txt](patches/README.txt).
 

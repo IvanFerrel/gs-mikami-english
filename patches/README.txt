@@ -1,6 +1,6 @@
 ==============================================================================
  GS (Ghost Sweeper) Mikami - PC Engine Super CD-ROM2
- English translation of the whole game, v1.0                       2026-12-23
+ English translation of the whole game, v1.0.1                     2026-12-23
  By Ivan Ferrel, made with the help of AI (Claude)
  https://github.com/IvanFerrel/gs-mikami-english
 ==============================================================================
@@ -63,9 +63,9 @@ The game itself is NOT included. You need your own copy of the disc.
         SHA-1  4a78d56ee058b785aa420f2a6f4819599236081f
 
      Track 02 AFTER the patch (English)      Size  44304624 bytes
-        CRC32  4536B12D
-        MD5    64c37771df02476253a776e41c93cbed
-        SHA-1  a646796c92b1a4901f31025571738a0146949f5e
+        CRC32  B6792D0B
+        MD5    91e352a5e7e076cb5feeaa6d71376564
+        SHA-1  2a8a459cd69c768abad0ef0fc3cbbdbab78ad0fb
 
 
 ------------------------------------------------------------------------------
@@ -95,16 +95,17 @@ The game itself is NOT included. You need your own copy of the disc.
     and the bonus menu.
   - Subtitles drawn by the game for voices without a balloon: narration, gate
     scene, scenes after the first fights, Okinu in the main
-    menu, expense report, last scene, the Card Battle quotes, and what the
-    fighters shout when they attack or use a special.
+    menu, expense report, last scene, the Card Battle quotes, what the
+    fighters shout when they attack or use a special, and in the bonus menu the
+    three chapter previews and the wrong-version screen (new in v1.0.1).
   - The staff credits. No source was found for how these names are read, so
     they may be wrong: Akira Takahashi, Kimiaki Kawahara,
     Keinosuke Akachi, Akira Hashino, Koji Yamada, Mari Maruyama, Yoshiaki
     Kadowaki, Madoka Sato.
 
-  Still in Japanese: the voices of the chapter previews and of the wrong-version
-  screen in the bonus menu, some signs drawn in the scenery, and the warnings
-  about the memory for saves. The theme song has its title and authors, not its lyrics.
+  Still in Japanese: some signs drawn in the scenery, and the warnings about the
+  memory for saves. The opening song, and the ending song in the bonus art, have
+  their title and authors, not their lyrics.
 
 
 ------------------------------------------------------------------------------
