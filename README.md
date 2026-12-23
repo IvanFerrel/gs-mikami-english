@@ -15,7 +15,9 @@ An English translation patch for the 1994 Banpresto adventure game, all three ch
 - Menus, buttons, cards, names, fight signs, title logo, chapter titles, expense reports, bonus menu and staff credits.
 - Subtitles drawn by the game itself for voices that had no text at all in the original: narration, talks before the fights, card fights and the main menu.
 
-Everything you see in a normal game is in English, except a few signs drawn in the scenery. Three things you will probably never meet are still in Japanese: the voices of the previews in the hidden bonus menu, the wrong System Card screen, and the warnings shown when the console's save memory has a problem. The opening song shows its title and authors once, without lyrics.
+Everything you see in a normal game is in English, except a few signs drawn in the scenery. Three things you will probably never meet are still in Japanese: the voices of the previews in the hidden bonus menu, the wrong System Card screen, and the warnings shown when the console's save memory has a problem.
+
+The game has two songs, and their lyrics are not translated, out of respect for their copyright. The opening song shows its title and authors once. The ending song shows nothing extra, because the staff credits are on the screen.
 
 ## Also in the patch
 
