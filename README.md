@@ -1,59 +1,109 @@
-# GS (Ghost Sweeper) Mikami - English translation (PC Engine Super CD-ROM2)
+# GS (Ghost Sweeper) Mikami (PC Engine CD) – English translation
 
-An English translation patch for the 1994 Banpresto adventure game, all three chapters. It is a patch only: **the game is not included**. You need your own copy of the Japanese disc.
+> [!WARNING]
+> **Don't load save states made with the Japanese disc or with an older patch.** They bring the old
+> program back, with strange text or a freeze. Saves made inside the game are fine.
 
-**[Download the patch](https://github.com/IvanFerrel/gs-mikami-english/releases/latest)**
+Fan patch that translates **GS (Ghost Sweeper) Mikami** (Banpresto, 1994, PC Engine Super CD-ROM²) into
+English: the whole game, all three chapters.
 
-| ![title](screenshots/01_title.png) | ![menu](screenshots/02_menu.png) | ![story](screenshots/03_story.png) |
+| Title | Card fight |
+|---|---|
+| ![Title](screenshots/01_title.png) | ![Card fight](screenshots/05_card_fight.png) |
+
+## Features
+
+- All the text balloons of the three chapters are in English.
+- Menus, buttons, cards, names, fight signs, title logo, chapter titles, expense reports, bonus menu
+  and staff credits are in English.
+- **Subtitles for voices that had no text at all**, not even in Japanese: narration, talks before the
+  fights, card fights and the main menu. The game itself draws them, no special emulator is needed.
+- Four bugs of the original game are fixed (see below).
+- New: red arrows on the town map mark the 12 buildings that can be entered.
+
+Notes:
+- Everything you see in a normal game is in English, except a few signs drawn in the scenery.
+- Still in Japanese, and hard to find: the voices of the previews in the hidden bonus menu, the wrong
+  System Card screen, and the warnings shown when the console's save memory has a problem.
+- In the last fight of chapter 1, what Mikami shouts when she attacks has no subtitle: there was no memory left.
+- The lyrics of the two songs are not translated, out of respect for their copyright. The opening song
+  shows its title and authors once. The ending song shows nothing extra, because the staff credits are
+  on the screen.
+
+## Download and patching
+
+Download the zip from [Releases](../../releases) or take the files from the `patches` folder. No game
+is provided.
+
+1. You need the Redump version of the disc: one .cue and 18 .bin files. Work on a copy of the folder.
+2. Apply the patch to the file `(Track 02).bin` of the copy with Delta Patcher or
+   [xdelta3](https://github.com/jmacd/xdelta-gpl/releases).
+3. Keep the original file name, and open the .cue in your emulator with the Super CD-ROM² System Card 3.0.
+
+| Patch | Disc (Redump) | File to patch |
 |---|---|---|
-| ![gate talk](screenshots/04_gate_talk.png) | ![card fight](screenshots/05_card_fight.png) | ![card fight 2](screenshots/06_card_fight_2.png) |
-| ![balloon](screenshots/07_balloon.png) | ![buttons](screenshots/08_buttons.png) | ![town map](screenshots/09_town_map.png) |
+| `GS Mikami - English (Track 02).xdelta` | GS (Ghost Sweeper) Mikami (Japan) | Track 02 (.bin), 44,304,624 bytes |
 
-## What is in English
+| Track 02 | CRC32 | MD5 | SHA-1 |
+|---|---|---|---|
+| Before (Japanese) | D8ED75CF | 94581d123168a43c4e39a3a06753fca6 | 4a78d56ee058b785aa420f2a6f4819599236081f |
+| After (English) | 4536B12D | 64c37771df02476253a776e41c93cbed | a646796c92b1a4901f31025571738a0146949f5e |
 
-- All the text balloons of the three chapters.
-- Menus, buttons, cards, names, fight signs, title logo, chapter titles, expense reports, bonus menu and staff credits.
-- Subtitles drawn by the game itself for voices that had no text at all in the original: narration, talks before the fights, card fights and the main menu.
+More help, and the data of the 18 tracks: [README.txt](patches/README.txt).
 
-Everything you see in a normal game is in English, except a few signs drawn in the scenery. Three things you will probably never meet are still in Japanese: the voices of the previews in the hidden bonus menu, the wrong System Card screen, and the warnings shown when the console's save memory has a problem.
+## Bugs of the original game, fixed
 
-The game has two songs, and their lyrics are not translated, out of respect for their copyright. The opening song shows its title and authors once. The ending song shows nothing extra, because the staff credits are on the screen.
+| Bug | Fix |
+|---|---|
+| Freeze after the opening song if you let it finish (seen in Beetle PCE, not in Mesen) | A sprite list said 11 parts but has 10 |
+| Black screen if you press a button just after the voice of the expense report begins | The game waits 45 frames before it reads the buttons |
+| Garbage at the bottom of the town map | The map stops at its last line |
+| Four balloons that are on the disc but were never shown (chapters 1 and 3) | They are shown |
 
-## Also in the patch
+## Guides
 
-- Fixes for bugs of the original game: the freeze after the opening song (seen in the Beetle PCE emulator), the black screen after the expense report, garbage at the bottom of the town map, and spoken lines whose balloon never appeared.
-- Red arrows on the town map over the buildings you can enter (not in the original).
-- Full list, hidden functions and the guide to Yokoshima's "lust" meter: [bug fixes and secrets](patch/GS%20Mikami%20-%20bug%20fixes%20and%20secrets.txt) (contains spoilers).
+- [How to play the cards](patches/How%20to%20play%20the%20cards.png): what each card does.
+- [Bug fixes and secrets](patches/GS%20Mikami%20-%20bug%20fixes%20and%20secrets.txt) (**spoilers**): chapter
+  select, bonus menu, all the fighters, and how to fill Yokoshima's "lust" meter in every chapter.
 
-## How to install
+## Technical details
 
-1. You need the Redump version of the disc, `GS (Ghost Sweeper) Mikami (Japan)`: one .cue and 18 .bin files.
-2. Make a copy of the folder. Apply `GS Mikami - English (Track 02).xdelta` to the file `(Track 02).bin` of the copy, with Delta Patcher or xdelta3.
-3. Keep the original file name, and open the .cue in your emulator with the Super CD-ROM2 System Card 3.0.
+- Only Track 02 (data) changes. The audio tracks are the same.
+- The error correction codes (EDC/ECC) of every changed sector were made again, so the image is still valid.
 
-| Track 02 | CRC32 | MD5 |
+| Code change | Offset in the Track 02 .bin | Bytes |
 |---|---|---|
-| Before (Redump) | `D8ED75CF` | `94581d123168a43c4e39a3a06753fca6` |
-| After (English) | `4536B12D` | `64c37771df02476253a776e41c93cbed` |
+| Opening sprite list, 11 to 10 parts | 0x8FAB2 | 0B → 0A |
+| Wait after the expense report voice | 0x693BD6 | 13 bytes |
 
-More help: [patch/README.txt](patch/README.txt). How the card fights work: [guide](patch/How%20to%20play%20the%20cards.png).
+## How it was made
 
-Do not load savestates made with the Japanese disc. Saves made inside the game are fine.
+* The texts were taken out of the disc, translated and put back. The letters, the pictures with words and
+  the title were drawn again in English.
+* The subtitles are a new small program inside the game, kept in empty parts of the disc. It knows which
+  voice is playing and draws the balloon.
+* The text of the voices without a balloon comes from an automatic transcription.
+* Made with the help of **AI** (Claude, by Anthropic): translation, changes to the program and tools. No
+  Japanese speaker has checked the translation, so there may be mistakes. If you find one, please open an
+  [issue](../../issues) with a screenshot.
+* Tested in the Beetle PCE core of RetroArch. Not tested on a real console.
 
-## Tested and not tested
+## More screenshots
 
-Tested in the Beetle PCE core (RetroArch). Not tested on a real console. The text of the voices without balloons comes from an automatic transcription and was not checked by a Japanese speaker, so there may be mistakes. If you find one, please open an issue with a screenshot.
+| | |
+|---|---|
+| ![Menu](screenshots/02_menu.png) | ![Story](screenshots/03_story.png) |
+| ![Talk at the gate](screenshots/04_gate_talk.png) | ![Card fight](screenshots/06_card_fight_2.png) |
+| ![Balloon](screenshots/07_balloon.png) | ![Buttons](screenshots/08_buttons.png) |
+| ![Town map](screenshots/09_town_map.png) | |
 
 ## Credits
 
 - **Ivan Ferrel**: idea, direction and playtesting of the whole game.
-- **Claude (AI, by Anthropic)**: translation, hacking and tools.
-
-## Use of AI
-
-This patch was made with the help of AI: the translation, the changes to the program and the tools. No Japanese speaker has checked the translation, so there may be mistakes.
+- **Claude** (AI): translation, hacking and tools.
 
 ## Legal
 
-Unofficial fan patch, free and non-commercial, not affiliated with the owners of the game or of *Ghost Sweeper Mikami* (Takashi Shiina, Shogakukan, ADK, Toei Animation, Banpresto). All names and trademarks belong to their owners.
+Unofficial fan patch, free and non-commercial, not affiliated with the owners of the game or of *Ghost Sweeper
+Mikami* (Takashi Shiina, Shogakukan, ADK, Toei Animation, Banpresto). All names and trademarks belong to their owners.
 No game is included: you need your own copy of the disc. Please don't sell this patch and don't share patched discs.
