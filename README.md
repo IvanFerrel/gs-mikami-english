@@ -103,6 +103,15 @@ More help, and the data of the 18 tracks: [README.txt](patches/README.txt).
 | ![Balloon](screenshots/07_balloon.png) | ![Buttons](screenshots/08_buttons.png) |
 | ![Town map](screenshots/09_town_map.png) | |
 
+### The hidden bonus menu (small spoilers)
+
+| | |
+|---|---|
+| ![Bonus menu](screenshots/10_bonus_menu.png) | ![Preview of chapter 1](screenshots/11_preview_1.png) |
+| ![Preview of chapter 2](screenshots/12_preview_2.png) | ![Wrong-version screen](screenshots/13_wrong_version.png) |
+
+How to open it: [Bug fixes and secrets](patches/GS%20Mikami%20-%20bug%20fixes%20and%20secrets.txt).
+
 ## Credits
 
 - **Ivan Ferrel**: idea, direction and playtesting of the whole game.
