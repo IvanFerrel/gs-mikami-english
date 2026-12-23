@@ -1,6 +1,6 @@
 ==============================================================================
  GS (Ghost Sweeper) Mikami - PC Engine Super CD-ROM2
- English translation of the whole game, v1.0.1                     2026-12-23
+ English translation of the whole game, v1.0.2                     2026-12-23
  By Ivan Ferrel, made with the help of AI (Claude)
  https://github.com/IvanFerrel/gs-mikami-english
 ==============================================================================
@@ -63,9 +63,9 @@ The game itself is NOT included. You need your own copy of the disc.
         SHA-1  4a78d56ee058b785aa420f2a6f4819599236081f
 
      Track 02 AFTER the patch (English)      Size  44304624 bytes
-        CRC32  B6792D0B
-        MD5    91e352a5e7e076cb5feeaa6d71376564
-        SHA-1  2a8a459cd69c768abad0ef0fc3cbbdbab78ad0fb
+        CRC32  A4371679
+        MD5    db52bbf5f2472abd3ce0172d44ee3212
+        SHA-1  221fc41cc755cf3fd38cb505b37f98dee13466ff
 
 
 ------------------------------------------------------------------------------
@@ -103,9 +103,9 @@ The game itself is NOT included. You need your own copy of the disc.
     Keinosuke Akachi, Akira Hashino, Koji Yamada, Mari Maruyama, Yoshiaki
     Kadowaki, Madoka Sato.
 
-  Still in Japanese: some signs drawn in the scenery, and the warnings about the
-  memory for saves. The opening song, and the ending song in the bonus art, have
-  their title and authors, not their lyrics.
+  Still in Japanese: a few small signs drawn in the scenery. The warnings
+  about the memory for saves are in English since v1.0.2. The opening song,
+  and the ending song in the bonus art, have their title and authors, not their lyrics.
 
 
 ------------------------------------------------------------------------------

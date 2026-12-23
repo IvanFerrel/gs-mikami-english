@@ -23,13 +23,19 @@ English: the whole game, all three chapters.
 
 Notes:
 - Everything you see in a normal game is in English, except a few signs drawn in the scenery.
-- Still in Japanese, and hard to find: the warnings shown when the console's save memory has a problem.
 - In the last fight of chapter 1, what Mikami shouts when she attacks has no subtitle: there was no memory left.
 - The lyrics of the two songs are not translated, out of respect for their copyright. The opening song
   shows its title and authors once, and so does the ending song in the bonus art. During the ending
   itself nothing extra is shown, because the staff credits are on the screen.
 
-## What's new in v1.0.1
+## What's new
+
+**v1.0.2**
+
+- The three warnings shown when the console's save memory is full or damaged are in English.
+- Nothing else in the game changed.
+
+**v1.0.1**
 
 - The hidden bonus menu is now complete in English: subtitles for the three chapter previews, the
   wrong-version screen and the shopkeeper's voice, and an English background.
@@ -53,7 +59,7 @@ is provided.
 | Track 02 | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|
 | Before (Japanese) | D8ED75CF | 94581d123168a43c4e39a3a06753fca6 | 4a78d56ee058b785aa420f2a6f4819599236081f |
-| After (English) | B6792D0B | 91e352a5e7e076cb5feeaa6d71376564 | 2a8a459cd69c768abad0ef0fc3cbbdbab78ad0fb |
+| After (English) | A4371679 | db52bbf5f2472abd3ce0172d44ee3212 | 221fc41cc755cf3fd38cb505b37f98dee13466ff |
 
 More help, and the data of the 18 tracks: [README.txt](patches/README.txt).
 
@@ -102,6 +108,12 @@ More help, and the data of the 18 tracks: [README.txt](patches/README.txt).
 | ![Talk at the gate](screenshots/04_gate_talk.png) | ![Card fight](screenshots/06_card_fight_2.png) |
 | ![Balloon](screenshots/07_balloon.png) | ![Buttons](screenshots/08_buttons.png) |
 | ![Town map](screenshots/09_town_map.png) | |
+
+### The warnings about the save memory
+
+| | |
+|---|---|
+| ![Memory full](screenshots/14_memory_full.png) | ![Memory damaged](screenshots/15_memory_damaged.png) |
 
 ### The hidden bonus menu (small spoilers)
 
