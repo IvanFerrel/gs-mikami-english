@@ -165,7 +165,7 @@ The game itself is NOT included. You need your own copy of the disc.
 
   Credits
      Ivan Ferrel : idea, direction and playtesting of the whole game.
-     smurfbert : testing on a real console (Turbo Everdrive Pro).
+     MUV Ville (smurfbert) : testing on a real console (Turbo Everdrive Pro).
      Claude (AI) : translation, hacking and tools.
 
   Project page (newest version, and the place to report mistakes)
@@ -198,9 +198,9 @@ The game itself is NOT included. You need your own copy of the disc.
                 the screen was being drawn.
   The fix     : the colors are now sent between one picture and the next.
                 The translation did not change.
-  Confirmed   : by smurfbert on a real console with a Turbo Everdrive Pro:
-                intro movie, start of the story and first card fight, with no
-                glitches.
+  Confirmed   : by MUV Ville on a real console with a Turbo Everdrive Pro:
+                intro movie, start of the story, three card fights and part of
+                the story after them, with no glitches.
   Not tested  : the rest of the game on a real console. It was tested in the
                 Beetle PCE core of RetroArch.
 

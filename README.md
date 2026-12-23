@@ -32,8 +32,8 @@ Notes:
 
 **v1.0.3**
 
-- **Now works without glitches on real hardware**, confirmed by **smurfbert** with a Turbo Everdrive Pro (intro movie,
-  start of the story and first card fight).
+- **Now works without glitches on real hardware**, confirmed by **MUV Ville** with a Turbo Everdrive Pro (intro movie,
+  start of the story, three card fights and part of the story after them).
 - What was wrong: on a real console, a line of bad pixels showed for an instant when a subtitle appeared. The
   subtitles sent their colors to the video chip while the screen was being drawn. Now they are sent between one
   picture and the next. Emulators do not show this glitch, and the original game does not have it.
@@ -108,8 +108,8 @@ More help, and the data of the 18 tracks: [README.txt](patches/README.txt).
   Japanese speaker has checked the translation, so there may be mistakes. If you find one, please open an
   [issue](../../issues) with a screenshot.
 * The whole game was tested in the Beetle PCE core of RetroArch.
-* On a real console (Turbo Everdrive Pro), smurfbert tested v1.0.3 in the intro movie, the start of the story and the
-  first card fight, with no glitches. The rest of the game has not been tested on a console. If you see something wrong
+* On a real console (Turbo Everdrive Pro), MUV Ville tested v1.0.3 in the intro movie, the start of the story, three
+  card fights and part of the story after them, with no glitches. The rest of the game has not been tested on a console. If you see something wrong
   there, please open an [issue](../../issues).
 
 ## More screenshots
@@ -139,7 +139,7 @@ How to open it: [Bug fixes and secrets](patches/GS%20Mikami%20-%20bug%20fixes%20
 ## Credits
 
 - **Ivan Ferrel**: idea, direction and playtesting of the whole game.
-- **smurfbert**: testing on a real console (Turbo Everdrive Pro).
+- **MUV Ville** (smurfbert): testing on a real console (Turbo Everdrive Pro).
 - **Claude** (AI): translation, hacking and tools.
 
 ## Legal
