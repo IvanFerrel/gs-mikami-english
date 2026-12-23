@@ -1,6 +1,8 @@
 ==============================================================================
  GS (Ghost Sweeper) Mikami - PC Engine Super CD-ROM2
- English translation of the whole game                             2026-12-22
+ English translation of the whole game, v1.0                       2026-12-23
+ By Ivan Ferrel, made with the help of AI (Claude)
+ https://github.com/IvanFerrel/gs-mikami-english
 ==============================================================================
 
 FILES IN THIS PACKAGE
@@ -154,5 +156,32 @@ The game itself is NOT included. You need your own copy of the disc.
    17     4553472   85070FA2  7578e47c46ca5aaeb75a50219ce3c971
    18      874944   666AC6FA  36f37f9ad3d23bdb1379c7de9723a652
    .cue      1964   2F5EB192  78d26a635cc98f17495370804ae940b7
+
+
+------------------------------------------------------------------------------
+ 8. CREDITS, USE OF AI AND LEGAL NOTICE
+------------------------------------------------------------------------------
+
+  Credits
+     Ivan Ferrel : idea, direction and playtesting of the whole game.
+     Claude (AI) : translation, hacking and tools.
+
+  Project page (newest version, and the place to report mistakes)
+     https://github.com/IvanFerrel/gs-mikami-english
+
+  Use of AI
+     This patch was made with the help of AI (Claude, by Anthropic): the
+     translation, the changes to the program and the tools. The text of the
+     voices without a balloon comes from an automatic transcription. No Japanese
+     speaker has checked the translation, so there may be mistakes.
+
+  Legal notice
+     This is an unofficial fan project, free and non-commercial. It has no
+     relation with the owners of the game or of Ghost Sweeper Mikami (Takashi
+     Shiina, Shogakukan, ADK, Toei Animation, Banpresto). All names and
+     trademarks belong to their owners.
+     The game is NOT included: you need your own copy of the disc. Please do not
+     sell this patch, and do not share discs that are already patched.
+     It comes with no guarantee. Use it at your own risk, on a copy.
 
 ==============================================================================

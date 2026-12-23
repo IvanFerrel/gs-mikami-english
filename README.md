@@ -47,6 +47,13 @@ Tested in the Beetle PCE core (RetroArch). Not tested on a real console. The tex
 ## Credits
 
 - **Ivan Ferrel**: idea, direction and playtesting of the whole game.
-- Translation, hacking and tools made with the help of Claude (AI).
+- **Claude (AI, by Anthropic)**: translation, hacking and tools.
 
-GS Mikami belongs to its owners (Takashi Shiina, Shogakukan, ADK, Toei Animation, Banpresto). This is a free, non-commercial fan project with no relation to them. Please do not sell it.
+## Use of AI
+
+This patch was made with the help of AI: the translation, the changes to the program and the tools. No Japanese speaker has checked the translation, so there may be mistakes.
+
+## Legal
+
+Unofficial fan patch, free and non-commercial, not affiliated with the owners of the game or of *Ghost Sweeper Mikami* (Takashi Shiina, Shogakukan, ADK, Toei Animation, Banpresto). All names and trademarks belong to their owners.
+No game is included: you need your own copy of the disc. Please don't sell this patch and don't share patched discs.
