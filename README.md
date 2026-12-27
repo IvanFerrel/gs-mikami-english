@@ -18,17 +18,37 @@ English: the whole game, all three chapters.
   and staff credits are in English.
 - **Subtitles for voices that had no text at all**, not even in Japanese: narration, talks before the
   fights, card fights and the main menu. The game itself draws them, no special emulator is needed.
-- Four bugs of the original game are fixed (see below).
-- New: red arrows on the town map mark the 12 buildings that can be entered.
+- Five bugs of the original game are fixed (see below).
+- New: on the town map, a red arrow and a **sign with the name of the place** mark the 12 buildings that can be entered.
+- New: the code of the hidden bonus menu is typed only once.
 
 Notes:
-- Everything you see in a normal game is in English, except a few signs drawn in the scenery.
-- In the last fight of chapter 1, what Mikami shouts when she attacks has no subtitle: there was no memory left.
+- Everything you see in a normal game is in English, also the signs in the scenery, except a few scribbles too small to read.
+- What the karaoke television says is our own caption, not the words of the song.
 - The lyrics of the two songs are not translated, out of respect for their copyright. The opening song
   shows its title and authors once, and so does the ending song in the bonus art. During the ending
   itself nothing extra is shown, because the staff credits are on the screen.
 
 ## What's new
+
+**v1.0.4**
+
+- **Town map**: a sign with the name of the place over each of the 12 buildings you can enter.
+- **Signs in the scenery** in English: department store, public bath, talisman shop, Banpresto, Dr. Chaos's home and
+  the karaoke television.
+- **New subtitles**: the shouts in the last fights of chapter 1 (the three Mikamis and the horse demon), and Okinu
+  hitting Yokoshima in chapter 2.
+- **Bonus menu**: you type the code only once. The game keeps it in its save data, and the menu opens by itself after
+  the ending.
+- Fixed: a strip of the picture showed at the top of the screen in the ending.
+- Tested in the Beetle PCE core of RetroArch. Not tested on a real console yet.
+
+| | |
+|---|---|
+| ![Names on the town map](screenshots/09_town_map.png) | ![More names on the town map](screenshots/16_map_names.png) |
+| ![Karaoke television](screenshots/17_karaoke.png) | ![Sign in the store](screenshots/18_store.png) |
+| ![Glass case of the store](screenshots/19_store_case.png) | ![Public bath](screenshots/20_bath.png) |
+| ![Okinu hits Yokoshima](screenshots/21_okinu_hits.png) | ![Last fight of chapter 1](screenshots/22_last_fight.png) |
 
 **v1.0.3**
 
@@ -68,7 +88,7 @@ is provided.
 | Track 02 | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|
 | Before (Japanese) | D8ED75CF | 94581d123168a43c4e39a3a06753fca6 | 4a78d56ee058b785aa420f2a6f4819599236081f |
-| After (English) | 2C7FB444 | 20ddb6999cb5211f5e6b00b9b5fdf3c9 | fc05e374e0a61dff22ffc5b2704e323158b37fbb |
+| After (English) | 3F2DDBDC | 36ccb917ae46ed9e8a42a04b4357c1ee | 60116c27ef78bb49dc502625d5ac575f3cfc29d4 |
 
 More help, and the data of the 18 tracks: [README.txt](patches/README.txt).
 
@@ -80,6 +100,7 @@ More help, and the data of the 18 tracks: [README.txt](patches/README.txt).
 | Black screen if you press a button just after the voice of the expense report begins | The game waits 45 frames before it reads the buttons |
 | Garbage at the bottom of the town map | The map stops at its last line |
 | Four balloons that are on the disc but were never shown (chapters 1 and 3) | They are shown |
+| A strip of the picture at the top of the screen in the ending (not compared with the Japanese disc) | The scroll is set before the screen begins |
 
 ## Guides
 
@@ -119,7 +140,6 @@ More help, and the data of the 18 tracks: [README.txt](patches/README.txt).
 | ![Menu](screenshots/02_menu.png) | ![Story](screenshots/03_story.png) |
 | ![Talk at the gate](screenshots/04_gate_talk.png) | ![Card fight](screenshots/06_card_fight_2.png) |
 | ![Balloon](screenshots/07_balloon.png) | ![Buttons](screenshots/08_buttons.png) |
-| ![Town map](screenshots/09_town_map.png) | |
 
 ### The warnings about the save memory
 

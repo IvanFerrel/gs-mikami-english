@@ -1,6 +1,6 @@
 ==============================================================================
  GS (Ghost Sweeper) Mikami - PC Engine Super CD-ROM2
- English translation of the whole game, v1.0.3                     2026-12-23
+ English translation of the whole game, v1.0.4                     2026-12-27
  By Ivan Ferrel, made with the help of AI (Claude)
  https://github.com/IvanFerrel/gs-mikami-english
 ==============================================================================
@@ -63,9 +63,9 @@ The game itself is NOT included. You need your own copy of the disc.
         SHA-1  4a78d56ee058b785aa420f2a6f4819599236081f
 
      Track 02 AFTER the patch (English)      Size  44304624 bytes
-        CRC32  2C7FB444
-        MD5    20ddb6999cb5211f5e6b00b9b5fdf3c9
-        SHA-1  fc05e374e0a61dff22ffc5b2704e323158b37fbb
+        CRC32  3F2DDBDC
+        MD5    36ccb917ae46ed9e8a42a04b4357c1ee
+        SHA-1  60116c27ef78bb49dc502625d5ac575f3cfc29d4
 
 
 ------------------------------------------------------------------------------
@@ -103,7 +103,12 @@ The game itself is NOT included. You need your own copy of the disc.
     Keinosuke Akachi, Akira Hashino, Koji Yamada, Mari Maruyama, Yoshiaki
     Kadowaki, Madoka Sato.
 
-  Still in Japanese: a few small signs drawn in the scenery. The warnings
+  - The signs drawn in the scenery that can be read: department store, public
+    bath, talisman shop, Banpresto, Dr. Chaos's home and the karaoke television
+    (new in v1.0.4). What the karaoke television says is our own caption, not
+    the words of the song.
+
+  Still in Japanese: a few scribbles in the scenery, too small to read. The warnings
   about the memory for saves are in English since v1.0.2. The opening song,
   and the ending song in the bonus art, have their title and authors, not their lyrics.
 
@@ -113,7 +118,9 @@ The game itself is NOT included. You need your own copy of the disc.
 ------------------------------------------------------------------------------
 
   - Town map: red arrows mark the 12 buildings that can be entered. The original
-    game does not have them. This patch adds them.
+    game does not have them. This patch adds them. Since v1.0.4 each one also has
+    a small sign with the name of the place.
+  - The code of the hidden bonus menu is typed only once (new in v1.0.4).
   - Subtitles for voices that had no text at all, not even in Japanese: scenes
     without a balloon, scenes on a black background, and the card fights, with
     what the fighters shout. The game itself draws them. More about it, and the
@@ -188,8 +195,20 @@ The game itself is NOT included. You need your own copy of the disc.
 
 
 ------------------------------------------------------------------------------
- 9. REAL CONSOLE, AND WHAT IS NEW IN V1.0.3
+ 9. WHAT IS NEW IN V1.0.4, AND THE REAL CONSOLE
 ------------------------------------------------------------------------------
+
+  New in v1.0.4
+    - Town map: a sign with the name of the place over each of the 12 buildings.
+    - Signs in the scenery in English (see section 4).
+    - Subtitles for the shouts in the last fights of chapter 1 (the three
+      Mikamis and the horse demon), and for Okinu when she hits Yokoshima in
+      chapter 2.
+    - Bonus menu: type the code once. The game keeps it in its save data, and
+      from then on the menu opens by itself after the ending.
+    - Ending: a strip of the picture no longer shows at the top of the screen.
+    Tested in the Beetle PCE core of RetroArch. v1.0.4 was NOT tested on a real
+    console yet. What follows is about v1.0.3.
 
   The problem : in v1.0.2 and older, on a real console, a line of bad pixels
                 showed for an instant when a subtitle appeared. Emulators do
