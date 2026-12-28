@@ -33,6 +33,8 @@ Notes:
 
 **v1.0.4**
 
+**This looks like the final version: there are no known problems left to fix.** If you find one, please open an [issue](../../issues).
+
 - **Town map**: a sign with the name of the place over each of the 12 buildings you can enter.
 - **Signs in the scenery** in English: department store, public bath, talisman shop, Banpresto, Dr. Chaos's home and
   the karaoke television.
